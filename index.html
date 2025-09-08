@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a class="brand" href="index.html">Shubham<span>Singh</span></a>
+            <button class="nav-toggle" aria-label="Open Menu" aria-expanded="false">☰</button>
+            <nav class="nav" data-nav>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+                <a class="btn small" href="todo.html">To-Do App</a>
+                <a class="btn small" href="products.html">Products</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container grid two">
+                <div>
+                    <h1>Front-End Developer <br /><span class="accent">HTML • CSS • JavaScript</span></h1>
+                    <P class="lead">I build clean, responsive UIs and interactive web apps. Scroll to see featured
+                        projects or try my live To-Do app and product listing demo.</P>
+                    <div class="action">
+                        <a href="#projects" class="btn">View Projects</a>
+                        <a href="products.html" class="btn ghost">Shop Demo</a>
+                    </div>
+                </div>
+                <div>
+                    <div class="hero-card">
+                        <h3>Quick Links</h3>
+                        <ul class="tick-list">
+                            <li>Responsive, mobile-first layouts</li>
+                            <li>DOM manipulation & state</li>
+                            <li>LocalStorage persistence</li>
+                            <li>Filter & sort UX</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="about" class="section">
+            <div class="container">
+                <h2>About</h2>
+                <p>I'm a web developer focused on modern front-end. I enjoy translating ideas into delightful,
+                    accessible interfaces and small apps. This portfolio is a consoliated project built with vanilla
+                    HTML, CSS, and JavaScript.</p>
+            </div>
+        </section>
+
+        <section id="projects" class="section alt">
+            <div class="container">
+                <h2>Projects</h2>
+                <div class="grid three cards">
+                    <article class="card project">
+                        <h3>To-Do / Notes App</h3>
+                        <p>Lightweight task manager with add, toggle, delete, search, filters and localStorage
+                            persistence.</p>
+                        <a href="todo.html" class="btn">Open App</a>
+                    </article>
+                    <article class="card project">
+                        <h3>Product Listing</h3>
+                        <p>E-commerce-style grid with category filters, price range, and sorting by rating/price.</p>
+                        <a href="products.html" class="btn">Open page</a>
+                    </article>
+                    <article class="card project">
+                        <h3>Portfolio Website</h3>
+                        <p>Multi-page responsive site showcasing skills, projects and a contact form UI.</p>
+                        <a href="#contact" class="btn">Contact Me</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container">
+                <h2>Contact</h2>
+                <form class="card form" id="contactForm">
+                    <div class="grid two gap">
+                        <label>Full name
+                            <input type="text" name="name" required placeholder="Your name" />
+                        </label>
+                        <label>Email
+                            <input type="email" name="email" required placeholder="you@example.com" />
+                        </label>
+                    </div>
+                    <label>Message
+                        <textarea name="message" rows="5" required
+                            placeholder="Tell me about your project..."></textarea>
+                    </label>
+                    <div class="right"><button class="btn" type="submit">Send</button></div>
+                    <p class="muted">* Demo form: shows a success toast; no backend submissions.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container foot">
+            <p>© <span id="year"></span>Shubham Singh</p>
+            <div class="social">
+                <a href="#" aria-label="GitHub">GitHub</a>
+                <a href="#" aria-label="LinkedIn">LinkedIn</a>
+                <a href="#" aria-label="Twitter">X</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

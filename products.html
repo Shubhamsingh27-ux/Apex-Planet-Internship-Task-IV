@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a class="brand" href="index.html">← Back to Portfolio</a>
+            <nav class="nav">
+                <a class="btn small" href="todo.html">To-Do App</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section">
+        <div class="container">
+            <h1>Product Listing</h1>
+            <div class="card">
+                <div class="grid three gap">
+                    <label>Category
+                        <select id="catFilter">
+                            <option value="all">All</option>
+                            <option value="electronics">Electronics</option>
+                            <option value="home">Home</option>
+                            <option value="fashion">Fashion</option>
+                            <option value="sports">Sports</option>
+                        </select>
+                    </label>
+                    <label>Max Price (₹)
+                        <input type="range" id="priceRange" min="0" max="5000" value="5000" />
+                        <span id="priceValue" class="muted">≤ 5000</span>
+                    </label>
+                    <label>Sort By
+                        <select id="sortBy">
+                            <option value="ratingDesc">Rating (High-> Low)</option>
+                            <option value="priceAsc">Price (Low-> High)</option>
+                            <option value="priceDesc">Price (High-> Low)</option>
+                        </select>
+                    </label>
+                </div>
+                <div id="productsGrid" class="grid three cards mt"></div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container foot">
+            <p>© <span id="year"></span> Shubham Singh</p>
+        </div>
+    </footer>
+
+    <script src="products.js"></script>
+</body>
+
+</html>

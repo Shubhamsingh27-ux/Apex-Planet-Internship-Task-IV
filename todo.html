@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a class="brand" href="index.html">← Back to Portfolio</a>
+            <nav class="nav">
+                <a class="btn small" href="products.html">Products</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="section">
+        <div class="container">
+            <h1>To-Do / Notes</h1>
+            <div class="card">
+                <form id="todoForm" class="grid two gap">
+                    <input id="todoInput" type="text" placeholder="Add a task..." required />
+                    <button class="btn" type="submit">Add</button>
+                </form>
+                <div class="toolbar grid two gap mt">
+                    <input id="searchInput" type="search" placeholder="search tasks..." />
+                    <div class="filter-wrap">
+                        <select id="statusFilter" aria-label="Status filter">
+                            <option value="all">All</option>
+                            <option value="active">Active</option>
+                            <option value="completed">Completed</option>
+                        </select>
+                        <button id="clearCompleted" class="btn ghost small">Clear Completed</button>
+                    </div>
+                </div>
+                <ul id="todoList" class="todo-list"></ul>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container foot">
+            <p>©<span id="year"></span> Shubham Singh</p>
+        </div>
+    </footer>
+
+    <script src="todo.js"></script>
+</body>
+
+</html>
