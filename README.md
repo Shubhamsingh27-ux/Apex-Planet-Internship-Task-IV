@@ -14,13 +14,13 @@ This project demonstrates practical web development skills: responsive design, D
 - Displays product cards in a grid.
 - Fully responsive layout demonstrating dynamic rendering.
 
-  **Tech Stack**
+**Tech Stack**
 
 - HTML5
 - CSS3 (Responsive design, Grid layout, Theming)
 - JavaScript (DOM manipulation, LocalStorage, Event handling)
 
-  **Folder Structure**
+**Folder Structure**
   
 - index.html         // Main portfolio homepage
 - todo.html          // To-Do app page
