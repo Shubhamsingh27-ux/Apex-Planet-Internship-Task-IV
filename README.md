@@ -22,13 +22,13 @@ This project demonstrates practical web development skills: responsive design, D
 
   **Folder Structure**
   
-index.html         // Main portfolio homepage
-todo.html          // To-Do app page
-products.html      // Products display page
-styles.css         // Shared CSS file
-main.js            // Shared JS (Navbar toggle, Contact form)
-todo.js            // To-Do app interactivity logic
-products.js        // Product listing interactivity
+- index.html         // Main portfolio homepage
+- todo.html          // To-Do app page
+- products.html      // Products display page
+- styles.css         // Shared CSS file
+- main.js            // Shared JS (Navbar toggle, Contact form)
+- todo.js            // To-Do app interactivity logic
+- products.js        // Product listing interactivity
 
 **Responsive Design**
 
